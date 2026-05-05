@@ -1,0 +1,32 @@
+[
+    {
+        "student_id": "101",
+        "name": "Bibekanad",
+        "grade": "B"
+    },
+    {
+        "student_id": "102",
+        "name": "Sujoy",
+        "grade": "F"
+    },
+    {
+        "student_id": "103",
+        "name": "Ram",
+        "grade": "C"
+    },
+    {
+        "student_id": "104",
+        "name": "Nishi",
+        "grade": "D"
+    },
+    {
+        "student_id": "105",
+        "name": "Krishna",
+        "grade": "A"
+    },
+    {
+        "student_id": "107",
+        "name": "Tilak",
+        "grade": "A"
+    }
+]
